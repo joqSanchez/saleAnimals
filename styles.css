@@ -565,7 +565,7 @@ body {
 }
 
 .container_element_services{
-    background-image: url('/imgFondo.png');
+    background-image: url('./imgFondo.png');
     background-size: contain; /* Ajusta la imagen para que quepa entera */
     background-repeat: no-repeat; /* Evita que la imagen se duplique */
     background-position: right center;
